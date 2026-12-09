@@ -1,0 +1,12 @@
+{
+  "authorization_id": "SEC-AUTH-2026-001",
+  "authorization_owner": "安全团队 / 业务负责人姓名",
+  "environment": "staging",
+  "non_destructive_only": true,
+  "allowed_hosts": [
+    "localhost",
+    "127.0.0.1",
+    "staging.example.internal"
+  ],
+  "notes": "仅限上述已获内部书面授权的本地或预发测试环境使用，严禁填入未授权公网或生产写接口地址。"
+}
